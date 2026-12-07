@@ -55,7 +55,7 @@ jobs:
     container:
       # Root is required to use the runner's root-owned NFS cache.
       # The nightly image. Not pinned by digest: the registry deletes the untagged images a moving tag leaves behind.
-      image: cr.hf.co/lerobot/lerobot:gpu # zizmor: ignore[unpinned-images]
+      image: cr.hf.co/lerobot/lerobot:nightly-gpu # zizmor: ignore[unpinned-images]
       options: --gpus all --shm-size=16g --user root
     defaults:
       run:
